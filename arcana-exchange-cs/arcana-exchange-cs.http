@@ -1,0 +1,6 @@
+@arcana_exchange_cs_HostAddress = http://localhost:5169
+
+GET {{arcana_exchange_cs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
